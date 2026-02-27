@@ -1,0 +1,102 @@
+.checkout-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.checkout-title {
+    color: #2e7d32;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #444;
+    margin-left: 5px;
+}
+
+.form-group input {
+    padding: 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4caf50;
+}
+
+.submit-button {
+    background-color: #4caf50;
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 15px;
+}
+
+.submit-button:hover {
+    background-color: #388e3c;
+}
+
+.submit-button:active {
+    transform: scale(0.98);
+}
+
+.submit-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.order-success {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.order-id-badge {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 25px 0;
+    border: 2px dashed #4caf50;
+    font-family: monospace;
+    font-size: 1.3rem;
+}
+
+.back-home-btn {
+    display: inline-block;
+    margin-top: 20px;
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.back-home-btn:hover {
+    text-decoration: underline;
+}
