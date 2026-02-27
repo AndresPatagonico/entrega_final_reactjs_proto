@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   // Desde Github hay que pasar le base.
-  //base: "/preentrega2_proto_reactjs/",
+  base: "/entrega_final_reactjs_proto/",
 })

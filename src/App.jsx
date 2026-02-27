@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+{/*import { BrowserRouter, Routes, Route } from 'react-router-dom';*/}
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import NavBar from './components/NavBar/NavBar';
 import ItemListContainer from './components/ItemListContainer/ItemListContainer';
 import ItemDetailContainer from './components/ItemDetailContainer/ItemDetailContainer';
@@ -9,8 +10,7 @@ import Checkout from './components/Checkout/Checkout';
 function App() {
   return (
     <div className="App">
-      <BrowserRouter>
-      {/*<BrowserRouter basename="/preentrega2_proto_reactjs">*/}
+      <HashRouter>
         <CartProvider>
           <>
             <NavBar />
@@ -23,7 +23,7 @@ function App() {
             </Routes>
           </>
         </CartProvider>
-      </BrowserRouter>
+      </HashRouter>
     </div>
   );
 }
